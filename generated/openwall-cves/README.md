@@ -105,6 +105,98 @@ Source: <https://www.openwall.com/lists/oss-security/2026/06/29/6>
 - <https://infosec.exchange/@sigdevel/116668958927817708>
 - <https://bdu.fstec.ru/vul/2025-15479>
 
+## CVE-2026-138368: lwext4 through 1.0.0 Out-of-Bounds Read via ext4_dir_dx_checksum
+
+[![CVE card](cve-cve-2026-138368-34f49f31922c/cve-cve-2026-138368-34f49f31922c.png)](https://www.cve.org/CVERecord?id=CVE-2026-138368)
+
+[PoC and References (TXT)](cve-cve-2026-138368-34f49f31922c/cve-cve-2026-138368-34f49f31922c.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-138368>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-138368>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138368.json>
+- <https://github.com/gkostka/lwext4/issues/169>
+- <https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_dir_idx.c#L212-L240>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_dir_idx.c#L281-L311>
+- <https://www.vulncheck.com/advisories/lwext4-through-1.0.0-out-of-bounds-read-via-ext4-dir-dx-checksum>
+
+## CVE-2026-138369: lwext4 through 1.0.0 Out-of-Bounds Write in ext4_fs_init_block_bitmap
+
+[![CVE card](cve-cve-2026-138369-984763c74682/cve-cve-2026-138369-984763c74682.png)](https://www.cve.org/CVERecord?id=CVE-2026-138369)
+
+[PoC and References (TXT)](cve-cve-2026-138369-984763c74682/cve-cve-2026-138369-984763c74682.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-138369>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-138369>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138369.json>
+- <https://github.com/gkostka/lwext4/issues/170>
+- <https://github.com/gkostka/lwext4/issues/171>
+- <https://github.com/gkostka/lwext4/issues/173>
+- <https://github.com/gkostka/lwext4/pull/111>
+- <https://github.com/gkostka/lwext4/commit/b9c842f168e6044bd03fe34e1237eda33c299908>
+- <https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_fs.c#L351-L366>
+- <https://www.vulncheck.com/advisories/lwext4-through-1.0.0-out-of-bounds-write-in-ext4-fs-init-block-bitmap>
+
+## CVE-2026-138370: lwext4 through 1.0.0 Out-of-Bounds Write via ext4_fs_mark_bitmap_end
+
+[![CVE card](cve-cve-2026-138370-8f87a8923d58/cve-cve-2026-138370-8f87a8923d58.png)](https://www.cve.org/CVERecord?id=CVE-2026-138370)
+
+[PoC and References (TXT)](cve-cve-2026-138370-8f87a8923d58/cve-cve-2026-138370-8f87a8923d58.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-138370>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-138370>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138370.json>
+- <https://github.com/gkostka/lwext4/issues/172>
+- <https://github.com/Aladdin-R-D/lwext4/commit/2760ed20808fd63b0fde9150157531fe8190c0b7>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_fs.c#L272-L284>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_fs.c#L338-L372>
+- <https://www.vulncheck.com/advisories/lwext4-through-1.0.0-out-of-bounds-write-via-ext4-fs-mark-bitmap-end>
+
+## CVE-2026-138371: lwext4 through 1.0.0 Divide-by-Zero via ext4_fs_init_inode_table
+
+[![CVE card](cve-cve-2026-138371-2f0b8050887e/cve-cve-2026-138371-2f0b8050887e.png)](https://www.cve.org/CVERecord?id=CVE-2026-138371)
+
+[PoC and References (TXT)](cve-cve-2026-138371-2f0b8050887e/cve-cve-2026-138371-2f0b8050887e.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-138371>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-138371>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138371.json>
+- <https://github.com/gkostka/lwext4/issues/174>
+- <https://github.com/gkostka/lwext4/pull/111>
+- <https://github.com/gkostka/lwext4/commit/b9c842f168e6044bd03fe34e1237eda33c299908>
+- <https://github.com/Aladdin-R-D/lwext4/commit/b32c54983898bd8bb97abacf0e8f9473d6cd48c1>
+- <https://github.com/gkostka/lwext4/blob/v1.0.0/src/ext4_fs.c#L429-L441>
+- <https://www.vulncheck.com/advisories/lwext4-through-1.0.0-divide-by-zero-via-ext4-fs-init-inode-table>
+
 ## CVE-2025-71474: lwext4 through 1.0.0 Out-of-Bounds Write via ext4_fs_init_block_bitmap
 
 [![CVE card](cve-cve-2025-71474-95013befe19b/cve-cve-2025-71474-95013befe19b.png)](https://www.cve.org/CVERecord?id=CVE-2025-71474)
@@ -3516,6 +3608,29 @@ Source: <https://www.cve.org/CVERecord?id=CVE-2026-132754>
 - <https://github.com/sigdevel/pocs/blob/main/res/mediainfo/7/mediainfo_7>
 - <https://www.vulncheck.com/advisories/mediainfolib-before-26.10-out-of-bounds-read-via-file-mpeg4-meta-iloc>
 
+## CVE-2026-138380: MediaInfoLib before 26.10 Heap-Based Buffer Over-Read via File_Ogg::Data_Parse
+
+[![CVE card](cve-cve-2026-138380-30718cb6c65c/cve-cve-2026-138380-30718cb6c65c.png)](https://www.cve.org/CVERecord?id=CVE-2026-138380)
+
+[PoC and References (TXT)](cve-cve-2026-138380-30718cb6c65c/cve-cve-2026-138380-30718cb6c65c.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-138380>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-138380>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138380.json>
+- <https://github.com/MediaArea/MediaInfoLib/issues/2614>
+- <https://github.com/MediaArea/MediaInfoLib/pull/2617>
+- <https://github.com/MediaArea/MediaInfoLib/commit/fdb989ae7dec05818b2efa189611fdd5d324cc57>
+- <https://github.com/MediaArea/MediaInfoLib/blob/v26.05/Source/MediaInfo/Multiple/File_Ogg.cpp#L346-L352>
+- <https://github.com/MediaArea/MediaInfoLib/releases/tag/v26.10>
+- <https://www.vulncheck.com/advisories/mediainfolib-before-26.10-heap-based-buffer-over-read-via-file-ogg-data-parse>
+
 ## CVE-2025-70102: dhcpcd: NULL Pointer Dereference in Configuration Option Parsing Product: dhcpcd
 
 [![Openwall CVE card](openwall-2026-10-30-8/openwall-2026-10-30-8.png)](https://www.openwall.com/lists/oss-security/2026/10/30/8)
@@ -3534,6 +3649,51 @@ Source: <https://www.openwall.com/lists/oss-security/2026/10/30/8>
 - <https://github.com/NetworkConfiguration/dhcpcd/issues/567>
 - <https://github.com/sigdevel/pocs/blob/main/res/dhcpcd/1/if-options_c_1886/if-options_c_1886>
 - <https://github.com/NetworkConfiguration/dhcpcd/commit/117742d755b591764036dd4218f314f748a3d2b7>
+
+## CVE-2025-71475: FFmpeg 7.1 before 7.1.2 NULL Pointer Dereference via AAC USAC Decoder Initialization
+
+[![CVE card](cve-cve-2025-71475-33cc6cc953eb/cve-cve-2025-71475-33cc6cc953eb.png)](https://www.cve.org/CVERecord?id=CVE-2025-71475)
+
+[PoC and References (TXT)](cve-cve-2025-71475-33cc6cc953eb/cve-cve-2025-71475-33cc6cc953eb.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2025-71475>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2025-71475>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/71xxx/CVE-2025-71475.json>
+- <https://trac.ffmpeg.org/ticket/11639>
+- <https://github.com/FFmpeg/FFmpeg/commit/fcf180d9ea27b7dc29658c9dc3488ae6fac3ebd9>
+- <https://github.com/FFmpeg/FFmpeg/commit/10c774906cdbb1e695f7b17791fae759396f65e9>
+- <https://github.com/FFmpeg/FFmpeg/blob/n7.1.1/libavcodec/aac/aacdec.c#L195>
+- <https://github.com/FFmpeg/FFmpeg/releases/tag/n7.1.2>
+- <https://www.vulncheck.com/advisories/ffmpeg-7.1-before-7.1.2-null-pointer-dereference-via-aac-usac-decoder-initialization>
+
+## CVE-2025-71476: FFmpeg 7.1 before 8.1 NULL Pointer Dereference via HEVC Slice Segment State
+
+[![CVE card](cve-cve-2025-71476-3ae42a20e2b7/cve-cve-2025-71476-3ae42a20e2b7.png)](https://www.cve.org/CVERecord?id=CVE-2025-71476)
+
+[PoC and References (TXT)](cve-cve-2025-71476-3ae42a20e2b7/cve-cve-2025-71476-3ae42a20e2b7.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2025-71476>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2025-71476>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/71xxx/CVE-2025-71476.json>
+- <https://trac.ffmpeg.org/ticket/11652>
+- <https://github.com/FFmpeg/FFmpeg/commit/76827a6f3bdc908a52b6f534c5b668e8e5f781b9>
+- <https://github.com/FFmpeg/FFmpeg/blob/n8.0.3/libavcodec/hevc/hevcdec.c#L3546-L3551>
+- <https://github.com/FFmpeg/FFmpeg/releases/tag/n8.1>
+- <https://www.vulncheck.com/advisories/ffmpeg-7.1-before-8.1-null-pointer-dereference-via-hevc-slice-segment-state>
 
 ## CVE-2025-52290: FFmpeg NULL pointer dereference in avpriv_h264_has_num_reorder_frames
 
