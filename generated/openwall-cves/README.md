@@ -3462,6 +3462,52 @@ Source: <https://www.cve.org/CVERecord?id=CVE-2026-132778>
 - <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/136/136_gf_sg_proto_field_is_sftime_offset_scenegraph_vrml_proto_c_1283>
 - <https://www.vulncheck.com/advisories/gpac-before-26.07.0-uncontrolled-recursion-dos-via-gf-sg-proto-field-is-sftime-offset>
 
+## CVE-2026-140036: GPAC through 26.07.0 NULL Pointer Dereference in gf_scene_ns_new
+
+[![CVE card](cve-cve-2026-140036-a408e4ee44f2/cve-cve-2026-140036-a408e4ee44f2.png)](https://www.cve.org/CVERecord?id=CVE-2026-140036)
+
+[PoC and References (TXT)](cve-cve-2026-140036-a408e4ee44f2/cve-cve-2026-140036-a408e4ee44f2.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-140036>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/233/233_gf_scene_ns_new_compositor_scene_ns_c_394.xmt>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-140036>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140036.json>
+- <https://github.com/gpac/gpac/issues/4080>
+- <https://github.com/gpac/gpac/commit/d390ac23a853ef68076ac60dc654597eb3feb131>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/scene_ns.c#L390-L394>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/233/233_gf_scene_ns_new_compositor_scene_ns_c_394.xmt>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-gf-scene-ns-new>
+
+## CVE-2026-140037: GPAC through 26.07.0 Stack-Based Buffer Overflow via SDP_IsDynamicPayload
+
+[![CVE card](cve-cve-2026-140037-a7db92673947/cve-cve-2026-140037-a7db92673947.png)](https://www.cve.org/CVERecord?id=CVE-2026-140037)
+
+[PoC and References (TXT)](cve-cve-2026-140037-a7db92673947/cve-cve-2026-140037-a7db92673947.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-140037>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/234/234_SDP_IsDynamicPayload_ietf_sdp_c_450.sdp>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-140037>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140037.json>
+- <https://github.com/gpac/gpac/issues/4081>
+- <https://github.com/gpac/gpac/commit/496ac94c5f06a3d05e0d05c0fa6876b47530484a>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/ietf/sdp.c#L437-L446>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/234/234_SDP_IsDynamicPayload_ietf_sdp_c_450.sdp>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-stack-based-buffer-overflow-via-sdp-isdynamicpayload>
+
 ## CVE-2026-135440: MediaInfoLib before 26.10 Use-After-Free via File_Vorbis::Setup
 
 [![CVE card](cve-cve-2026-135440-6667df6edcf8/cve-cve-2026-135440-6667df6edcf8.png)](https://www.cve.org/CVERecord?id=CVE-2026-135440)
@@ -3714,6 +3760,52 @@ Source: <https://www.openwall.com/lists/oss-security/2026/10/20/6>
 - <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/52xxx/CVE-2025-52290.json>
 - <https://infosec.exchange/@sigdevel/116733488628458667>
 - <https://ffmpeg.org/>
+
+## CVE-2026-140034: Fraunhofer HHI VVdeC 3.3.0 NULL Pointer Dereference via DecLibParser::xDecodeSliceHead
+
+[![CVE card](cve-cve-2026-140034-24069e4d64c8/cve-cve-2026-140034-24069e4d64c8.png)](https://www.cve.org/CVERecord?id=CVE-2026-140034)
+
+[PoC and References (TXT)](cve-cve-2026-140034-24069e4d64c8/cve-cve-2026-140034-24069e4d64c8.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-140034>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/vvdec/vvdecapp/13/13_xDecodeSliceHead_DecoderLib_DecLibParser_cpp_465>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-140034>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140034.json>
+- <https://github.com/fraunhoferhhi/vvdec/issues/481>
+- <https://github.com/fraunhoferhhi/vvdec/commit/1c56fed87644fe93b52a5bc83c64c1c69ff82605>
+- <https://github.com/fraunhoferhhi/vvdec/blob/v3.3.0/source/Lib/DecoderLib/DecLibParser.cpp#L437-L465>
+- <https://github.com/sigdevel/pocs/blob/main/res/vvdec/vvdecapp/13/13_xDecodeSliceHead_DecoderLib_DecLibParser_cpp_465>
+- <https://github.com/fraunhoferhhi/vvdec>
+- <https://www.vulncheck.com/advisories/fraunhofer-hhi-vvdec-3.3.0-null-pointer-dereference-via-declibparser-xdecodeslicehead>
+
+## CVE-2026-140035: Fraunhofer HHI VVdeC 3.3.0 NULL Pointer Dereference via Picture::getSubPicBuf
+
+[![CVE card](cve-cve-2026-140035-014a15badc19/cve-cve-2026-140035-014a15badc19.png)](https://www.cve.org/CVERecord?id=CVE-2026-140035)
+
+[PoC and References (TXT)](cve-cve-2026-140035-014a15badc19/cve-cve-2026-140035-014a15badc19.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-140035>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/vvdec/vvdecapp/14/14_getSubPicBuf_CommonLib_Picture_h_123_asan_variant.bin>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-140035>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140035.json>
+- <https://github.com/fraunhoferhhi/vvdec/issues/482>
+- <https://github.com/fraunhoferhhi/vvdec/commit/53b370dc4cfb48177564babcdb412d030b7e6959>
+- <https://github.com/fraunhoferhhi/vvdec/blob/v3.3.0/source/Lib/CommonLib/Picture.h#L119-L124>
+- <https://github.com/sigdevel/pocs/blob/main/res/vvdec/vvdecapp/14/14_getSubPicBuf_CommonLib_Picture_h_123_asan_variant.bin>
+- <https://github.com/fraunhoferhhi/vvdec>
+- <https://www.vulncheck.com/advisories/fraunhofer-hhi-vvdec-3.3.0-null-pointer-dereference-via-picture-getsubpicbuf>
 
 ## CVE-2026-124030: GPAC/MP4Box scenegraph/commands.c:346 NULL Pointer Dereference in gf_sg_command_apply
 
