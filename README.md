@@ -179,6 +179,7 @@
 | [CVE-2026-135445](https://www.cve.org/CVERecord?id=CVE-2026-135445) | [CVE-2026-135445: MediaInfoLib before 26.10 Divide-by-Zero via TimeCode::FromString](https://www.cve.org/CVERecord?id=CVE-2026-135445)<br>&nbsp; |
 | [CVE-2026-132754](https://www.cve.org/CVERecord?id=CVE-2026-132754) | [CVE-2026-132754: MediaInfoLib before 26.10 Out-of-Bounds Read via File_Mpeg4::meta_iloc](https://www.cve.org/CVERecord?id=CVE-2026-132754)<br>&nbsp; |
 | [CVE-2026-138380](https://www.cve.org/CVERecord?id=CVE-2026-138380) | [CVE-2026-138380: MediaInfoLib before 26.10 Heap-Based Buffer Over-Read via File_Ogg::Data_Parse](https://www.cve.org/CVERecord?id=CVE-2026-138380) |
+| [CVE-2026-140121](https://www.cve.org/CVERecord?id=CVE-2026-140121) | [CVE-2026-140121: GPAC through 26.07.0 NULL Pointer Dereference in mp4_mux_cenc_update](https://www.cve.org/CVERecord?id=CVE-2026-140121)<br>&nbsp; |
 | [CVE-2025-70102](https://www.openwall.com/lists/oss-security/2026/10/30/8) | [CVE-2025-70102: dhcpcd: NULL Pointer Dereference in Configuration Option Parsing](https://www.openwall.com/lists/oss-security/2026/10/30/8)<br>&nbsp; |
 | [CVE-2025-71475](https://www.cve.org/CVERecord?id=CVE-2025-71475) | [CVE-2025-71475: FFmpeg 7.1 before 7.1.2 NULL Pointer Dereference via AAC USAC Decoder Initialization](https://www.cve.org/CVERecord?id=CVE-2025-71475) |
 | [CVE-2025-71476](https://www.cve.org/CVERecord?id=CVE-2025-71476) | [CVE-2025-71476: FFmpeg 7.1 before 8.1 NULL Pointer Dereference via HEVC Slice Segment State](https://www.cve.org/CVERecord?id=CVE-2025-71476) |

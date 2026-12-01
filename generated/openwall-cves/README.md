@@ -3677,6 +3677,29 @@ Not provided in source.
 - <https://github.com/MediaArea/MediaInfoLib/releases/tag/v26.10>
 - <https://www.vulncheck.com/advisories/mediainfolib-before-26.10-heap-based-buffer-over-read-via-file-ogg-data-parse>
 
+## CVE-2026-140121: GPAC through 26.07.0 NULL Pointer Dereference in mp4_mux_cenc_update
+
+[![CVE card](cve-cve-2026-140121-916abac90d7b/cve-cve-2026-140121-916abac90d7b.png)](https://www.cve.org/CVERecord?id=CVE-2026-140121)
+
+[PoC and References (TXT)](cve-cve-2026-140121-916abac90d7b/cve-cve-2026-140121-916abac90d7b.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-140121>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/225/225_mp4_mux_cenc_update_filters_mux_isom_c_4871.mp4>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-140121>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140121.json>
+- <https://github.com/gpac/gpac/issues/4072>
+- <https://github.com/gpac/gpac/commit/6c0f0718e62832c6df3207f8ecdf465dd62ae69f>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/filters/mux_isom.c#L4594>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/225/225_mp4_mux_cenc_update_filters_mux_isom_c_4871.mp4>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-mp4-mux-cenc-update>
+
 ## CVE-2025-70102: dhcpcd: NULL Pointer Dereference in Configuration Option Parsing Product: dhcpcd
 
 [![Openwall CVE card](openwall-2026-10-30-8/openwall-2026-10-30-8.png)](https://www.openwall.com/lists/oss-security/2026/10/30/8)
