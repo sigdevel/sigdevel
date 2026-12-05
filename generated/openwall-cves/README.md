@@ -3508,6 +3508,144 @@ Source: <https://www.cve.org/CVERecord?id=CVE-2026-140037>
 - <https://github.com/gpac/gpac>
 - <https://www.vulncheck.com/advisories/gpac-through-26.07.0-stack-based-buffer-overflow-via-sdp-isdynamicpayload>
 
+## CVE-2026-145483: GPAC through 26.07.0 Type Confusion in ils2d_check_changes
+
+[![CVE card](cve-cve-2026-145483-5fc36cf9b812/cve-cve-2026-145483-5fc36cf9b812.png)](https://www.cve.org/CVERecord?id=CVE-2026-145483)
+
+[PoC and References (TXT)](cve-cve-2026-145483-5fc36cf9b812/cve-cve-2026-145483-5fc36cf9b812.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145483>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/228/228_ils2d_check_changes_compositor_mpeg4_geometry_ils2d_c_67.xmt>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145483>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145483.json>
+- <https://github.com/gpac/gpac/issues/4075>
+- <https://github.com/gpac/gpac/commit/141167d2d9f71b51e059014bdfc6b96416e1476f>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_geometry_ils2d.c#L48-L67>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/228/228_ils2d_check_changes_compositor_mpeg4_geometry_ils2d_c_67.xmt>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-type-confusion-in-ils2d-check-changes>
+
+## CVE-2026-145484: GPAC through 26.07.0 Heap Buffer Overflow via stbl_AddCTS
+
+[![CVE card](cve-cve-2026-145484-ea58ea509326/cve-cve-2026-145484-ea58ea509326.png)](https://www.cve.org/CVERecord?id=CVE-2026-145484)
+
+[PoC and References (TXT)](cve-cve-2026-145484-ea58ea509326/cve-cve-2026-145484-ea58ea509326.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145484>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/230/230_stbl_AddCTS_isomedia_stbl_write_c_343.mp4>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145484>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145484.json>
+- <https://github.com/gpac/gpac/issues/4077>
+- <https://github.com/gpac/gpac/commit/28439dbfe389daac9be2d4280fc06d1a76667136>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/isomedia/stbl_write.c#L325-L345>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/230/230_stbl_AddCTS_isomedia_stbl_write_c_343.mp4>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-heap-buffer-overflow-via-stbl-addcts>
+
+## CVE-2026-145485: GPAC through 26.07.0 Type Confusion in PointSet2D_Draw
+
+[![CVE card](cve-cve-2026-145485-f5f9e75e5a40/cve-cve-2026-145485-f5f9e75e5a40.png)](https://www.cve.org/CVERecord?id=CVE-2026-145485)
+
+[PoC and References (TXT)](cve-cve-2026-145485-f5f9e75e5a40/cve-cve-2026-145485-f5f9e75e5a40.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145485>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/227/227_PointSet2D_Draw_compositor_mpeg4_geometry_2d_c_719.xmt>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145485>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145485.json>
+- <https://github.com/gpac/gpac/issues/4074>
+- <https://github.com/gpac/gpac/commit/bdfe7c2ad1a4d57cbce17302249f0a1320f2ed9f>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_geometry_2d.c#L701-L716>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/227/227_PointSet2D_Draw_compositor_mpeg4_geometry_2d_c_719.xmt>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-type-confusion-in-pointset2d-draw>
+
+## CVE-2026-145486: GPAC through 26.07.0 NULL Pointer Dereference in gf_vrml_node_clone
+
+[![CVE card](cve-cve-2026-145486-cf20b3f97bf8/cve-cve-2026-145486-cf20b3f97bf8.png)](https://www.cve.org/CVERecord?id=CVE-2026-145486)
+
+[PoC and References (TXT)](cve-cve-2026-145486-cf20b3f97bf8/cve-cve-2026-145486-cf20b3f97bf8.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145486>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/229/229_gf_vrml_node_clone_scenegraph_vrml_proto_c_455.xmt>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145486>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145486.json>
+- <https://github.com/gpac/gpac/issues/4076>
+- <https://github.com/gpac/gpac/commit/94fa5dca3aefe34d0bfd42422eef823b9531bd28>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/vrml_proto.c#L435-L458>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/229/229_gf_vrml_node_clone_scenegraph_vrml_proto_c_455.xmt>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-gf-vrml-node-clone>
+
+## CVE-2026-145487: GPAC through 26.07.0 Use After Free in xmt_find_node
+
+[![CVE card](cve-cve-2026-145487-3a1654f467d9/cve-cve-2026-145487-3a1654f467d9.png)](https://www.cve.org/CVERecord?id=CVE-2026-145487)
+
+[PoC and References (TXT)](cve-cve-2026-145487-3a1654f467d9/cve-cve-2026-145487-3a1654f467d9.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145487>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/231/231_xmt_find_node_scene_manager_loader_xmt_c_750.xmt>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145487>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145487.json>
+- <https://github.com/gpac/gpac/issues/4078>
+- <https://github.com/gpac/gpac/commit/fb67716eaf9e013e5180acbaa1c9801893cbe13b>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scene_manager/loader_xmt.c#L720-L734>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/231/231_xmt_find_node_scene_manager_loader_xmt_c_750.xmt>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-use-after-free-in-xmt-find-node>
+
+## CVE-2026-145488: GPAC through 26.07.0 NULL Pointer Dereference in payt_set_param
+
+[![CVE card](cve-cve-2026-145488-5c6ebd566137/cve-cve-2026-145488-5c6ebd566137.png)](https://www.cve.org/CVERecord?id=CVE-2026-145488)
+
+[PoC and References (TXT)](cve-cve-2026-145488-5c6ebd566137/cve-cve-2026-145488-5c6ebd566137.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-145488>
+
+**PoC:**
+
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/232/232_payt_set_param_ietf_rtp_depacketizer_c_1290.sdp>
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-145488>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145488.json>
+- <https://github.com/gpac/gpac/issues/4079>
+- <https://github.com/gpac/gpac/commit/c14f82f862bbbdd98e3a3d6fd3a7df2f611fd30f>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/ietf/rtp_depacketizer.c#L1255-L1276>
+- <https://github.com/sigdevel/pocs/blob/main/res/gpac/MP4Box/232/232_payt_set_param_ietf_rtp_depacketizer_c_1290.sdp>
+- <https://github.com/gpac/gpac>
+- <https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-payt-set-param>
+
 ## CVE-2026-135440: MediaInfoLib before 26.10 Use-After-Free via File_Vorbis::Setup
 
 [![CVE card](cve-cve-2026-135440-6667df6edcf8/cve-cve-2026-135440-6667df6edcf8.png)](https://www.cve.org/CVERecord?id=CVE-2026-135440)
