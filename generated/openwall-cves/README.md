@@ -3646,6 +3646,50 @@ Source: <https://www.cve.org/CVERecord?id=CVE-2026-145488>
 - <https://github.com/gpac/gpac>
 - <https://www.vulncheck.com/advisories/gpac-through-26.07.0-null-pointer-dereference-in-payt-set-param>
 
+## CVE-2026-151975: GPAC MP4Box through 26.07.0 Use-After-Free in gf_filter_packet_destroy
+
+[![CVE card](cve-cve-2026-151975-a0248c13e66e/cve-cve-2026-151975-a0248c13e66e.png)](https://www.cve.org/CVERecord?id=CVE-2026-151975)
+
+[PoC and References (TXT)](cve-cve-2026-151975-a0248c13e66e/cve-cve-2026-151975-a0248c13e66e.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-151975>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-151975>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151975.json>
+- <https://github.com/gpac/gpac/issues/4144>
+- <https://github.com/gpac/gpac/commit/e2a3ecb7b3c0d58a074915e735f40b91ae196c81>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_session.c#L3663-L3686>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter.c#L3655-L3675>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_session.c#L763-L769>
+- <https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-use-after-free-in-gf-filter-packet-destroy>
+
+## CVE-2026-151976: GPAC MP4Box through 26.07.0 NULL Pointer Dereference in gf_filter_pid_send_event_downstream
+
+[![CVE card](cve-cve-2026-151976-64f2611f7637/cve-cve-2026-151976-64f2611f7637.png)](https://www.cve.org/CVERecord?id=CVE-2026-151976)
+
+[PoC and References (TXT)](cve-cve-2026-151976-64f2611f7637/cve-cve-2026-151976-64f2611f7637.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-151976>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-151976>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151976.json>
+- <https://github.com/gpac/gpac/issues/4146>
+- <https://github.com/gpac/gpac/commit/84ed88f01bebb7acaa8ea9c9dc46f1d4c4dae12e>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_pid.c#L8328-L8344>
+- <https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-null-pointer-dereference-in-gf-filter-pid-send-event-downstream>
+
 ## CVE-2026-135440: MediaInfoLib before 26.10 Use-After-Free via File_Vorbis::Setup
 
 [![CVE card](cve-cve-2026-135440-6667df6edcf8/cve-cve-2026-135440-6667df6edcf8.png)](https://www.cve.org/CVERecord?id=CVE-2026-135440)

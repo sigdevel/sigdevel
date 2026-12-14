@@ -178,6 +178,8 @@
 | [CVE-2026-145486](https://www.cve.org/CVERecord?id=CVE-2026-145486) | [CVE-2026-145486: GPAC through 26.07.0 NULL Pointer Dereference in gf_vrml_node_clone](https://www.cve.org/CVERecord?id=CVE-2026-145486)<br>&nbsp; |
 | [CVE-2026-145487](https://www.cve.org/CVERecord?id=CVE-2026-145487) | [CVE-2026-145487: GPAC through 26.07.0 Use After Free in xmt_find_node](https://www.cve.org/CVERecord?id=CVE-2026-145487)<br>&nbsp; |
 | [CVE-2026-145488](https://www.cve.org/CVERecord?id=CVE-2026-145488) | [CVE-2026-145488: GPAC through 26.07.0 NULL Pointer Dereference in payt_set_param](https://www.cve.org/CVERecord?id=CVE-2026-145488)<br>&nbsp; |
+| [CVE-2026-151975](https://www.cve.org/CVERecord?id=CVE-2026-151975) | [CVE-2026-151975: GPAC MP4Box through 26.07.0 Use-After-Free in gf_filter_packet_destroy](https://www.cve.org/CVERecord?id=CVE-2026-151975)<br>&nbsp; |
+| [CVE-2026-151976](https://www.cve.org/CVERecord?id=CVE-2026-151976) | [CVE-2026-151976: GPAC MP4Box through 26.07.0 NULL Pointer Dereference in gf_filter_pid_send_event_downstream](https://www.cve.org/CVERecord?id=CVE-2026-151976) |
 | [CVE-2026-135440](https://www.cve.org/CVERecord?id=CVE-2026-135440) | [CVE-2026-135440: MediaInfoLib before 26.10 Use-After-Free via File_Vorbis::Setup](https://www.cve.org/CVERecord?id=CVE-2026-135440)<br>&nbsp; |
 | [CVE-2026-135442](https://www.cve.org/CVERecord?id=CVE-2026-135442) | [CVE-2026-135442: MediaInfoLib before 26.10 Out-of-Bounds Read via File_Mpeg4v::Streams_Fill](https://www.cve.org/CVERecord?id=CVE-2026-135442) |
 | [CVE-2026-135443](https://www.cve.org/CVERecord?id=CVE-2026-135443) | [CVE-2026-135443: MediaInfoLib before 26.10 Out-of-Bounds Read via File_Vc1::Streams_Fill](https://www.cve.org/CVERecord?id=CVE-2026-135443)<br>&nbsp; |
