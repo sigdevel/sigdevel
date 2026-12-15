@@ -3690,6 +3690,52 @@ Not provided in source.
 - <https://github.com/gpac/gpac/blob/v26.07.0/src/filter_core/filter_pid.c#L8328-L8344>
 - <https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-null-pointer-dereference-in-gf-filter-pid-send-event-downstream>
 
+## CVE-2026-152918: GPAC MP4Box through 26.07.0 Type Confusion in Bitmap_BuildGraph via XMT
+
+[![CVE card](cve-cve-2026-152918-53c300dd71f5/cve-cve-2026-152918-53c300dd71f5.png)](https://www.cve.org/CVERecord?id=CVE-2026-152918)
+
+[PoC and References (TXT)](cve-cve-2026-152918-53c300dd71f5/cve-cve-2026-152918-53c300dd71f5.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-152918>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-152918>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152918.json>
+- <https://github.com/gpac/gpac/issues/4141>
+- <https://github.com/gpac/gpac/commit/91bc121c0c6b1eae7a716b3467db0ad000803e78>
+- <https://github.com/gpac/gpac/commit/84273878a1efa8fb5b26119b9bad6c768e075a01>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scene_manager/loader_xmt.c#L2081-L2084>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_bitmap.c#L55-L57>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/base_scenegraph.c#L1309-L1313>
+- <https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-type-confusion-in-bitmap-buildgraph-via-xmt>
+
+## CVE-2026-152919: GPAC MP4Box through 26.07.0 NULL Pointer Dereference via gf_node_replace_child
+
+[![CVE card](cve-cve-2026-152919-a6265c2ec723/cve-cve-2026-152919-a6265c2ec723.png)](https://www.cve.org/CVERecord?id=CVE-2026-152919)
+
+[PoC and References (TXT)](cve-cve-2026-152919-a6265c2ec723/cve-cve-2026-152919-a6265c2ec723.txt)
+
+Source: <https://www.cve.org/CVERecord?id=CVE-2026-152919>
+
+**PoC:**
+
+Not provided in source.
+
+**References:**
+
+- <https://www.cve.org/CVERecord?id=CVE-2026-152919>
+- <https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/152xxx/CVE-2026-152919.json>
+- <https://github.com/gpac/gpac/issues/4142>
+- <https://github.com/gpac/gpac/commit/d61668af61986652ec1951ac9a31c66075efbf77>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/base_scenegraph.c#L2459-L2473>
+- <https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/commands.c#L341-L345>
+- <https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-null-pointer-dereference-via-gf-node-replace-child>
+
 ## CVE-2026-135440: MediaInfoLib before 26.10 Use-After-Free via File_Vorbis::Setup
 
 [![CVE card](cve-cve-2026-135440-6667df6edcf8/cve-cve-2026-135440-6667df6edcf8.png)](https://www.cve.org/CVERecord?id=CVE-2026-135440)
